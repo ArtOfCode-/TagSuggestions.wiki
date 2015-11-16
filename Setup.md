@@ -1,5 +1,3 @@
-TagSuggestions is a [Python][1] script made to take active questions from the [Stack Exchange API][2] and parse them, using the title, body, and tags to suggest new tags the question should be tagged with.
-
 # Setup
 To set the script up, you'll need to follow a few steps.
 
