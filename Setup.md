@@ -1,4 +1,3 @@
-# Setup
 To set the script up, you'll need to follow a few steps.
 
 1. Dependencies
