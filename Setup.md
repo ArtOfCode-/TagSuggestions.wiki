@@ -52,9 +52,12 @@ You must specify *all or none* of these options.
 
 Once you've specified these details, the script will prompt you for the password, which is obscured as you type so that you don't reveal it in clear text.
 
------
+## 3. Application
+Congratulations, you've set up the script! It will now suggest tags. However, those more observant of you may have noticed that there's nothing in the codebase to actually suggest the edits. This is deliberate - I don't want this script automatically suggesting edits without human monitoring until I'm sure it's good. So: you'll need to apply the edits manually.
 
-Congratulations, you've set up the script!
+There are two possible ways to do this. If you've got 2k+ reputation on the Stack Exchange site you want to use this for, then you *can* - technically - apply the edits instantly. However, I recommend creating a new account to use this script with, as it then becomes possible to get statistics on how many of the edits would be community-approved. (If you do compile statistics, I'd appreciate it if you'd share them with me so I can see how the script's doing - though it's not essential.)
+
+Once you've got an account to suggest the edits with, you need to apply the edits manually as you would if you were editing questions normally.
 
 [1]: https://www.python.org/
 [2]: https://api.stackexchange.com/
